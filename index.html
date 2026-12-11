@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,14 +9,16 @@
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="manifest" href="manifest.json">
-<meta property="og:type" content="website">
-<meta property="og:title" content="VELORA CONSTRUCTION | Building Excellence">
-<meta property="og:description" content="Premium house development, construction and finishing services.">
-<meta property="og:url" content="https://velora-global11.github.io/construction-finishing-website/">
-<meta property="og:image" content="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VELORA CONSTRUCTION">
-<meta name="twitter:description" content="Building excellence. Creating beautiful spaces.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VELORA CONSTRUCTION | Building Excellence">
+  <meta property="og:description" content="Premium house development, construction and finishing services.">
+  <meta property="og:url" content="https://velora-global11.github.io/construction-finishing-website/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VELORA CONSTRUCTION">
+  <meta name="twitter:description" content="Building excellence. Creating beautiful spaces.">
+
   <title>VELORA CONSTRUCTION | Building Excellence</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,9 +36,15 @@
       --muted: #aeb7c2;
     }
 
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: 'DM Sans', sans-serif;
@@ -44,9 +53,14 @@
       line-height: 1.7;
     }
 
-    a { text-decoration: none; color: inherit; }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
 
-    button { font: inherit; }
+    button {
+      font: inherit;
+    }
 
     .container {
       width: min(1160px, 90%);
@@ -114,7 +128,9 @@
       transition: .3s;
     }
 
-    nav a:hover { color: var(--gold); }
+    nav a:hover {
+      color: var(--gold);
+    }
 
     .nav-cta {
       border: 1px solid var(--gold);
@@ -142,7 +158,10 @@
         url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover;
     }
 
-    .hero-content { max-width: 730px; padding: 100px 0; }
+    .hero-content {
+      max-width: 730px;
+      padding: 100px 0;
+    }
 
     .eyebrow {
       color: var(--gold);
@@ -163,7 +182,9 @@
       margin-bottom: 25px;
     }
 
-    .hero h1 span { color: var(--gold); }
+    .hero h1 span {
+      color: var(--gold);
+    }
 
     .hero p {
       color: #d5dbe2;
@@ -224,7 +245,9 @@
       text-transform: uppercase;
     }
 
-    section { padding: 100px 0; }
+    section {
+      padding: 100px 0;
+    }
 
     .section-heading {
       max-width: 650px;
@@ -237,7 +260,9 @@
       margin-bottom: 15px;
     }
 
-    .section-heading p { color: #6d7783; }
+    .section-heading p {
+      color: #6d7783;
+    }
 
     .about-grid {
       display: grid;
@@ -278,7 +303,9 @@
       margin: 22px 0;
     }
 
-    .services { background: #fff; }
+    .services {
+      background: #fff;
+    }
 
     .service-grid {
       display: grid;
@@ -317,10 +344,18 @@
       font-size: 14px;
     }
 
-    .projects { background: var(--navy); color: white; }
+    .projects {
+      background: var(--navy);
+      color: white;
+    }
 
-    .projects .section-heading h2 { color: white; }
-    .projects .section-heading p { color: #bac4d0; }
+    .projects .section-heading h2 {
+      color: white;
+    }
+
+    .projects .section-heading p {
+      color: #bac4d0;
+    }
 
     .project-grid {
       display: grid;
@@ -343,7 +378,9 @@
       transition: .5s;
     }
 
-    .project-card:hover img { transform: scale(1.06); }
+    .project-card:hover img {
+      transform: scale(1.06);
+    }
 
     .project-caption {
       position: absolute;
@@ -355,12 +392,56 @@
       color: white;
     }
 
-    .project-caption h3 { font-size: 20px; }
+    .project-caption h3 {
+      font-size: 20px;
+    }
 
     .project-note {
       margin-top: 25px;
       color: #b9c4d0;
       font-size: 12px;
+    }
+
+    /* OUR PROCESS SECTION */
+
+    .process {
+      background: #f7f4ed;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .process-card {
+      background: #fff;
+      padding: 32px 25px;
+      border-top: 3px solid #c9a45c;
+      box-shadow: 0 10px 30px rgba(16,27,43,.05);
+      transition: .3s;
+    }
+
+    .process-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 35px rgba(16,27,43,.10);
+    }
+
+    .process-card span {
+      color: #c9a45c;
+      font-family: 'Playfair Display', serif;
+      font-size: 35px;
+    }
+
+    .process-card h3 {
+      color: #101b2b;
+      font-size: 21px;
+      margin: 18px 0 12px;
+    }
+
+    .process-card p {
+      color: #737d88;
+      font-size: 14px;
     }
 
     .why-grid {
@@ -417,7 +498,9 @@
       font-size: 11px;
     }
 
-    .contact { background: #fff; }
+    .contact {
+      background: #fff;
+    }
 
     .contact-grid {
       display: grid;
@@ -464,7 +547,9 @@
       margin-bottom: 23px;
     }
 
-    .form-row { margin-bottom: 16px; }
+    .form-row {
+      margin-bottom: 16px;
+    }
 
     .form-row input,
     .form-row textarea {
@@ -478,7 +563,9 @@
     }
 
     .form-row input:focus,
-    .form-row textarea:focus { border-color: var(--gold); }
+    .form-row textarea:focus {
+      border-color: var(--gold);
+    }
 
     .form-row textarea {
       min-height: 130px;
@@ -509,7 +596,8 @@
       font-size: 21px;
     }
 
-    footer p, footer a {
+    footer p,
+    footer a {
       color: #b4bfcb;
       font-size: 13px;
     }
@@ -519,7 +607,9 @@
       margin: 9px 0;
     }
 
-    footer a:hover { color: var(--gold); }
+    footer a:hover {
+      color: var(--gold);
+    }
 
     .copyright {
       border-top: 1px solid #263548;
@@ -546,7 +636,9 @@
     }
 
     @media (max-width: 850px) {
-      .menu-btn { display: block; }
+      .menu-btn {
+        display: block;
+      }
 
       nav {
         display: none;
@@ -561,25 +653,65 @@
         gap: 20px;
       }
 
-      nav.active { display: flex; }
+      nav.active {
+        display: flex;
+      }
 
-      .about-grid, .contact-grid { grid-template-columns: 1fr; }
-      .service-grid { grid-template-columns: repeat(2, 1fr); }
-      .project-grid { grid-template-columns: repeat(2, 1fr); }
-      .about-image { min-height: 380px; }
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-grid,
+      .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-image {
+        min-height: 380px;
+      }
     }
 
     @media (max-width: 560px) {
-      section { padding: 70px 0; }
-      .hero { min-height: 620px; }
-      .hero-content { padding: 75px 0; }
-      .btn { margin: 5px 0; }
-      .trust-grid { grid-template-columns: repeat(2, 1fr); }
-      .service-grid, .project-grid, .why-grid, .footer-grid {
+      section {
+        padding: 70px 0;
+      }
+
+      .hero {
+        min-height: 620px;
+      }
+
+      .hero-content {
+        padding: 75px 0;
+      }
+
+      .btn {
+        margin: 5px 0;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-grid,
+      .project-grid,
+      .process-grid,
+      .why-grid,
+      .footer-grid {
         grid-template-columns: 1fr;
       }
-      .contact-form { padding: 25px 18px; }
-      .about-copy h2 { font-size: 35px; }
+
+      .contact-form {
+        padding: 25px 18px;
+      }
+
+      .about-copy h2 {
+        font-size: 35px;
+      }
     }
   </style>
 </head>
@@ -604,12 +736,14 @@
         <a href="#about">About</a>
         <a href="#services">Services</a>
         <a href="#projects">Projects</a>
+        <a href="#process">Our Process</a>
         <a href="#contact" class="nav-cta">Get a Consultation</a>
       </nav>
     </div>
   </header>
 
   <main>
+
     <section class="hero" id="home">
       <div class="container">
         <div class="hero-content">
@@ -628,10 +762,22 @@
 
     <div class="trust">
       <div class="container trust-grid">
-        <div class="trust-item"><strong>Quality</strong><span>Without Compromise</span></div>
-        <div class="trust-item"><strong>Precision</strong><span>In Every Detail</span></div>
-        <div class="trust-item"><strong>Integrity</strong><span>In Every Project</span></div>
-        <div class="trust-item"><strong>Excellence</strong><span>As Our Standard</span></div>
+        <div class="trust-item">
+          <strong>Quality</strong>
+          <span>Without Compromise</span>
+        </div>
+        <div class="trust-item">
+          <strong>Precision</strong>
+          <span>In Every Detail</span>
+        </div>
+        <div class="trust-item">
+          <strong>Integrity</strong>
+          <span>In Every Project</span>
+        </div>
+        <div class="trust-item">
+          <strong>Excellence</strong>
+          <span>As Our Standard</span>
+        </div>
       </div>
     </div>
 
@@ -663,45 +809,68 @@
         <div class="section-heading">
           <div class="eyebrow">What We Do</div>
           <h2>Our Services</h2>
-          <p>Comprehensive construction and finishing solutions, delivered with care and professional attention.</p>
+          <p>
+            Comprehensive construction and finishing solutions,
+            delivered with care and professional attention.
+          </p>
         </div>
 
         <div class="service-grid">
+
           <article class="service-card">
             <div class="service-number">01</div>
             <h3>House Development</h3>
-            <p>Building development solutions from planning and structural work to the creation of beautiful residential spaces.</p>
+            <p>
+              Building development solutions from planning and structural
+              work to the creation of beautiful residential spaces.
+            </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">02</div>
             <h3>Floor Screeding</h3>
-            <p>Carefully prepared, level floor surfaces that provide a strong foundation for your chosen floor finish.</p>
+            <p>
+              Carefully prepared, level floor surfaces that provide
+              a strong foundation for your chosen floor finish.
+            </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">03</div>
             <h3>POP Ceilings & Designs</h3>
-            <p>Elegant ceiling installations and decorative designs that bring character and refinement to interiors.</p>
+            <p>
+              Elegant ceiling installations and decorative designs
+              that bring character and refinement to interiors.
+            </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">04</div>
             <h3>Interior Painting</h3>
-            <p>Beautiful interior colour finishes, applied with attention to consistency, detail and presentation.</p>
+            <p>
+              Beautiful interior colour finishes, applied with
+              attention to consistency, detail and presentation.
+            </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">05</div>
             <h3>Exterior Painting</h3>
-            <p>Professional exterior finishes that enhance the appearance and protection of your property.</p>
+            <p>
+              Professional exterior finishes that enhance the
+              appearance and protection of your property.
+            </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">06</div>
             <h3>General Finishing</h3>
-            <p>Complete finishing solutions that bring every element of your building together beautifully.</p>
+            <p>
+              Complete finishing solutions that bring every
+              element of your building together beautifully.
+            </p>
           </article>
+
         </div>
       </div>
     </section>
@@ -711,73 +880,183 @@
         <div class="section-heading">
           <div class="eyebrow">Our Portfolio</div>
           <h2>Spaces That Inspire.</h2>
-          <p>A visual direction for the quality and style we aim to deliver.</p>
+          <p>
+            A visual direction for the quality and style
+            we aim to deliver.
+          </p>
         </div>
 
         <div class="project-grid">
+
           <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Modern luxury house inspiration">
-            <div class="project-caption"><h3>Modern Residential Design</h3></div>
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+              alt="Modern luxury house inspiration">
+            <div class="project-caption">
+              <h3>Modern Residential Design</h3>
+            </div>
           </div>
 
           <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Elegant living room inspiration">
-            <div class="project-caption"><h3>Interior Finishing</h3></div>
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"
+              alt="Elegant living room inspiration">
+            <div class="project-caption">
+              <h3>Interior Finishing</h3>
+            </div>
           </div>
 
           <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Contemporary home interior inspiration">
-            <div class="project-caption"><h3>Contemporary Living</h3></div>
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80"
+              alt="Contemporary home interior inspiration">
+            <div class="project-caption">
+              <h3>Contemporary Living</h3>
+            </div>
           </div>
+
         </div>
 
-        <p class="project-note">Portfolio images are illustrative inspiration images, not verified company projects. They will be replaced with genuine project photographs.</p>
+        <p class="project-note">
+          Portfolio images are illustrative inspiration images,
+          not verified company projects. They will be replaced
+          with genuine project photographs.
+        </p>
+      </div>
+    </section>
+
+    <!-- OUR PROCESS -->
+    <section class="process" id="process">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">How We Work</div>
+          <h2>A Clear Process. Exceptional Results.</h2>
+          <p>
+            Every successful project begins with a clear plan
+            and ends with careful attention to detail.
+          </p>
+        </div>
+
+        <div class="process-grid">
+
+          <article class="process-card">
+            <span>01</span>
+            <h3>Consultation</h3>
+            <p>
+              We listen to your ideas, understand your requirements
+              and discuss your vision.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span>02</span>
+            <h3>Planning & Quote</h3>
+            <p>
+              We discuss the scope of work, project requirements,
+              materials and quotation.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span>03</span>
+            <h3>Work & Craftsmanship</h3>
+            <p>
+              Our focus is on careful execution, quality workmanship
+              and professional coordination.
+            </p>
+          </article>
+
+          <article class="process-card">
+            <span>04</span>
+            <h3>Final Review</h3>
+            <p>
+              We review the completed work and address outstanding
+              details before handover.
+            </p>
+          </article>
+
+        </div>
       </div>
     </section>
 
     <section id="why-us">
       <div class="container">
+
         <div class="section-heading">
           <div class="eyebrow">The Difference</div>
           <h2>Why Choose Us?</h2>
-          <p>We believe exceptional results come from doing the important things right.</p>
+          <p>
+            We believe exceptional results come from
+            doing the important things right.
+          </p>
         </div>
 
         <div class="why-grid">
+
           <div class="why-item">
             <div class="why-icon">✦</div>
-            <div><h3>Attention to Detail</h3><p>We care about the small details that make a finished space feel complete.</p></div>
+            <div>
+              <h3>Attention to Detail</h3>
+              <p>
+                We care about the small details that make
+                a finished space feel complete.
+              </p>
+            </div>
           </div>
 
           <div class="why-item">
             <div class="why-icon">◆</div>
-            <div><h3>Quality Workmanship</h3><p>We value proper preparation, skilled execution and quality finishing.</p></div>
+            <div>
+              <h3>Quality Workmanship</h3>
+              <p>
+                We value proper preparation, skilled execution
+                and quality finishing.
+              </p>
+            </div>
           </div>
 
           <div class="why-item">
             <div class="why-icon">✓</div>
-            <div><h3>Professional Approach</h3><p>Clear communication and thoughtful coordination throughout the project.</p></div>
+            <div>
+              <h3>Professional Approach</h3>
+              <p>
+                Clear communication and thoughtful coordination
+                throughout the project.
+              </p>
+            </div>
           </div>
 
           <div class="why-item">
             <div class="why-icon">⌂</div>
-            <div><h3>Customer Satisfaction</h3><p>Your vision and expectations remain central to the work we undertake.</p></div>
+            <div>
+              <h3>Customer Satisfaction</h3>
+              <p>
+                Your vision and expectations remain central
+                to the work we undertake.
+              </p>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
 
     <section class="statement">
-      <h2>“A building becomes exceptional when every detail is treated with excellence.”</h2>
+      <h2>
+        “A building becomes exceptional when every detail
+        is treated with excellence.”
+      </h2>
       <p>Our Standard. Our Commitment.</p>
     </section>
 
     <section class="contact" id="contact">
       <div class="container contact-grid">
+
         <div class="contact-info">
           <div class="eyebrow">Let's Build Together</div>
           <h2>Your Vision Deserves Excellence.</h2>
-          <p>Tell us about your building or finishing project. We would be pleased to discuss how we can help.</p>
+          <p>
+            Tell us about your building or finishing project.
+            We would be pleased to discuss how we can help.
+          </p>
 
           <div class="contact-detail">
             <strong>Phone</strong>
@@ -799,33 +1078,48 @@
           <h3>Request a Consultation</h3>
 
           <div class="form-row">
-            <input type="text" id="name" placeholder="Your Full Name" required>
+            <input type="text" id="name"
+              placeholder="Your Full Name" required>
           </div>
 
           <div class="form-row">
-            <input type="tel" id="phone" placeholder="Your Phone Number" required>
+            <input type="tel" id="phone"
+              placeholder="Your Phone Number" required>
           </div>
 
           <div class="form-row">
-            <input type="text" id="service" placeholder="Service You Need" required>
+            <input type="text" id="service"
+              placeholder="Service You Need" required>
           </div>
 
           <div class="form-row">
-            <textarea id="message" placeholder="Tell us about your project..." required></textarea>
+            <textarea id="message"
+              placeholder="Tell us about your project..."
+              required></textarea>
           </div>
 
-          <button type="submit" class="btn">Send Enquiry on WhatsApp</button>
+          <button type="submit" class="btn">
+            Send Enquiry on WhatsApp
+          </button>
         </form>
+
       </div>
     </section>
+
   </main>
 
   <footer>
     <div class="container">
+
       <div class="footer-grid">
+
         <div>
           <h3>VELORA CONSTRUCTION</h3>
-          <p>Building excellence. Creating beautiful spaces. Delivering quality through every stage of construction and finishing.</p>
+          <p>
+            Building excellence. Creating beautiful spaces.
+            Delivering quality through every stage of
+            construction and finishing.
+          </p>
         </div>
 
         <div>
@@ -834,6 +1128,7 @@
           <a href="#about">About Us</a>
           <a href="#services">Our Services</a>
           <a href="#projects">Portfolio</a>
+          <a href="#process">Our Process</a>
           <a href="#contact">Contact</a>
         </div>
 
@@ -845,59 +1140,70 @@
           <a href="#services">Painting</a>
           <a href="#services">General Finishing</a>
         </div>
+
       </div>
 
       <div class="copyright">
-        © <span id="year"></span> VELORA CONSTRUCTION. All Rights Reserved.
+        © <span id="year"></span> VELORA CONSTRUCTION.
+        All Rights Reserved.
       </div>
+
     </div>
   </footer>
 
-  <a class="whatsapp" id="whatsappLink" href="#" aria-label="Chat on WhatsApp">✆</a>
+  <a class="whatsapp" id="whatsappLink"
+    href="#" aria-label="Chat on WhatsApp">✆</a>
 
   <script>
-    // REPLACE THIS WITH THE COMPANY'S REAL WHATSAPP NUMBER.
-    // Use country code and digits only. Example: 2348012345678
+    // REPLACE WITH THE COMPANY'S REAL WHATSAPP NUMBER.
+    // Use country code and digits only.
     const WHATSAPP_NUMBER = "2348000000000";
 
     const menuBtn = document.getElementById("menuBtn");
     const navigation = document.getElementById("navigation");
 
     menuBtn.addEventListener("click", () => {
-      navigation.classList.toggle("active");
+      const isOpen = navigation.classList.toggle("active");
+      menuBtn.setAttribute("aria-expanded", isOpen);
     });
 
     navigation.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => {
         navigation.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
       });
     });
 
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
 
     document.getElementById("whatsappLink").href =
       "https://wa.me/" + WHATSAPP_NUMBER;
 
-    document.getElementById("contactForm").addEventListener("submit", function(event) {
-      event.preventDefault();
+    document.getElementById("contactForm").addEventListener(
+      "submit",
+      function(event) {
+        event.preventDefault();
 
-      const name = document.getElementById("name").value.trim();
-      const phone = document.getElementById("phone").value.trim();
-      const service = document.getElementById("service").value.trim();
-      const message = document.getElementById("message").value.trim();
+        const name = document.getElementById("name").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const service = document.getElementById("service").value.trim();
+        const message = document.getElementById("message").value.trim();
 
-      const text =
-        "Hello, I would like to make a project enquiry.%0A%0A" +
-        "Name: " + encodeURIComponent(name) + "%0A" +
-        "Phone: " + encodeURIComponent(phone) + "%0A" +
-        "Service: " + encodeURIComponent(service) + "%0A" +
-        "Project Details: " + encodeURIComponent(message);
+        const text =
+          "Hello, I would like to make a project enquiry.\n\n" +
+          "Name: " + name + "\n" +
+          "Phone: " + phone + "\n" +
+          "Service: " + service + "\n" +
+          "Project Details: " + message;
 
-      window.open(
-        "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + text,
-        "_blank"
-      );
-    });
+        const whatsappURL =
+          "https://wa.me/" + WHATSAPP_NUMBER +
+          "?text=" + encodeURIComponent(text);
+
+        window.open(whatsappURL, "_blank");
+      }
+    );
   </script>
 
 </body>
