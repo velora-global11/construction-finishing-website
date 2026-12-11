@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velora-global11.github.io/construction-finishing-website/sitemap.xml
