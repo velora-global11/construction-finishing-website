@@ -1,0 +1,17 @@
+{
+  "name": "VELORA Construction",
+  "short_name": "VELORA",
+  "description": "Premium construction and finishing services.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101b2b",
+  "theme_color": "#101b2b",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
