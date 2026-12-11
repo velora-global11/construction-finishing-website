@@ -5,21 +5,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101b2b">
-  <meta name="description" content="Premium house development, construction and finishing services. We transform spaces into timeless homes.">
-
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="manifest" href="manifest.json">
-
+  <meta name="description" content="VELORA ESTATES — Home interiors, construction, finishing and more. Building excellence. Creating legacies.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="VELORA CONSTRUCTION | Building Excellence">
-  <meta property="og:description" content="Premium house development, construction and finishing services.">
+  <meta property="og:title" content="VELORA ESTATES | Home Interiors, Construction & More">
+  <meta property="og:description" content="We design. We build. We beautify your space.">
   <meta property="og:url" content="https://velora-global11.github.io/construction-finishing-website/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VELORA CONSTRUCTION">
-  <meta name="twitter:description" content="Building excellence. Creating beautiful spaces.">
 
-  <title>VELORA CONSTRUCTION | Building Excellence</title>
+  <title>VELORA ESTATES | Home Interiors, Construction & More</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,28 +21,28 @@
   <style>
     :root {
       --navy: #101b2b;
-      --navy-light: #192a40;
-      --gold: #c9a45c;
+      --navy2: #192a40;
+      --gold: #d0aa62;
       --cream: #f7f4ed;
-      --white: #ffffff;
-      --text: #283342;
-      --muted: #aeb7c2;
+      --ink: #263342;
+      --muted: #6e7884;
     }
 
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
     }
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
     body {
       font-family: 'DM Sans', sans-serif;
-      color: var(--text);
       background: var(--cream);
+      color: var(--ink);
       line-height: 1.7;
     }
 
@@ -58,74 +51,68 @@
       color: inherit;
     }
 
-    button {
-      font: inherit;
-    }
-
     .container {
       width: min(1160px, 90%);
       margin: auto;
     }
 
     .topbar {
-      background: #0b1421;
-      color: #d7dce2;
+      background: #09121e;
+      color: #d5dce4;
+      font-size: 11px;
+      letter-spacing: 1.4px;
       padding: 9px 0;
-      font-size: 12px;
-      letter-spacing: 1px;
     }
 
     .topbar .container {
       display: flex;
       justify-content: space-between;
-      gap: 15px;
+      gap: 12px;
       flex-wrap: wrap;
     }
 
     header {
-      background: var(--navy);
-      color: white;
       position: sticky;
       top: 0;
-      z-index: 1000;
-      border-bottom: 1px solid rgba(201,164,92,.2);
+      z-index: 20;
+      background: rgba(16,27,43,.98);
+      border-bottom: 1px solid rgba(208,170,98,.25);
     }
 
     .navbar {
-      min-height: 82px;
+      min-height: 80px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 25px;
+      gap: 24px;
     }
 
     .logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 27px;
-      font-weight: 700;
-      letter-spacing: 3px;
+      font: 700 26px 'Playfair Display', serif;
+      letter-spacing: 2px;
       color: var(--gold);
+      line-height: 1.1;
     }
 
-    .logo span {
+    .logo small {
       display: block;
-      color: white;
-      font-family: 'DM Sans', sans-serif;
-      font-size: 9px;
-      letter-spacing: 4px;
+      color: #fff;
       text-align: center;
+      font: 600 9px 'DM Sans', sans-serif;
+      letter-spacing: 3px;
+      margin-top: 6px;
     }
 
     nav {
       display: flex;
       align-items: center;
-      gap: 27px;
+      gap: 24px;
     }
 
     nav a {
-      color: #e1e5eb;
       font-size: 13px;
-      transition: .3s;
+      color: #e4e8ed;
+      transition: .2s;
     }
 
     nav a:hover {
@@ -134,42 +121,53 @@
 
     .nav-cta {
       border: 1px solid var(--gold);
-      padding: 10px 17px;
+      padding: 9px 15px;
       color: var(--gold);
     }
 
     .menu-btn {
       display: none;
-      color: white;
       background: none;
       border: 0;
+      color: white;
       font-size: 28px;
       cursor: pointer;
     }
 
+    /* HERO */
+
     .hero {
-      min-height: 690px;
-      display: flex;
-      align-items: center;
       position: relative;
-      color: white;
+      isolation: isolate;
+      overflow: hidden;
       background:
-        linear-gradient(90deg, rgba(9,18,30,.93), rgba(9,18,30,.48)),
+        linear-gradient(
+          90deg,
+          rgba(8,17,29,.97) 0%,
+          rgba(8,17,29,.88) 48%,
+          rgba(8,17,29,.46) 100%
+        ),
         url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover;
+      color: white;
     }
 
-    .hero-content {
-      max-width: 730px;
-      padding: 100px 0;
+    .hero .container {
+      min-height: 650px;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      gap: 35px;
+      padding-top: 65px;
+      padding-bottom: 65px;
     }
 
     .eyebrow {
       color: var(--gold);
-      text-transform: uppercase;
-      letter-spacing: 4px;
       font-size: 11px;
       font-weight: 700;
-      margin-bottom: 22px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
     }
 
     h1, h2, h3 {
@@ -178,32 +176,40 @@
     }
 
     .hero h1 {
-      font-size: clamp(42px, 6vw, 76px);
-      margin-bottom: 25px;
+      font-size: clamp(42px, 5.7vw, 70px);
+      max-width: 700px;
+      margin-bottom: 22px;
     }
 
     .hero h1 span {
       color: var(--gold);
     }
 
-    .hero p {
-      color: #d5dbe2;
-      font-size: 16px;
+    .hero-copy > p {
       max-width: 590px;
-      margin-bottom: 35px;
+      color: #d3dae2;
+      margin-bottom: 30px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
     .btn {
-      display: inline-block;
-      padding: 14px 25px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
       background: var(--gold);
+      border: 1px solid var(--gold);
       color: #101b2b;
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 1px;
       text-transform: uppercase;
-      border: 1px solid var(--gold);
-      transition: .3s;
+      transition: .25s;
     }
 
     .btn:hover {
@@ -213,136 +219,181 @@
 
     .btn-outline {
       background: transparent;
-      color: white;
-      border-color: rgba(255,255,255,.6);
-      margin-left: 10px;
+      color: #fff;
+      border-color: rgba(255,255,255,.55);
     }
+
+    .hero-profile {
+      justify-self: end;
+      width: min(100%, 360px);
+      position: relative;
+      padding: 12px;
+      border: 1px solid rgba(208,170,98,.75);
+      background: rgba(255,255,255,.04);
+      box-shadow: 0 25px 70px rgba(0,0,0,.3);
+    }
+
+    .hero-profile img {
+      display: block;
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+      object-position: center 27%;
+      background: #e8e5df;
+    }
+
+    .profile-caption {
+      padding: 14px 8px 7px;
+      text-align: center;
+    }
+
+    .profile-caption strong {
+      display: block;
+      font: 600 20px 'Playfair Display', serif;
+      color: var(--gold);
+      letter-spacing: 1px;
+    }
+
+    .profile-caption span {
+      display: block;
+      color: #e0e5eb;
+      font-size: 10px;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    /* TRUST STRIP */
 
     .trust {
       background: var(--navy);
       color: white;
-      padding: 28px 0;
+      padding: 25px 0;
     }
 
     .trust-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(4,1fr);
+      gap: 18px;
       text-align: center;
     }
 
-    .trust-item strong {
+    .trust strong {
       display: block;
       color: var(--gold);
-      font-family: 'Playfair Display', serif;
-      font-size: 20px;
+      font: 600 20px 'Playfair Display', serif;
     }
 
-    .trust-item span {
-      font-size: 11px;
-      color: #c2cad4;
+    .trust span {
+      font-size: 10px;
+      color: #c4ccd5;
       letter-spacing: 1px;
       text-transform: uppercase;
     }
 
     section {
-      padding: 100px 0;
+      padding: 88px 0;
     }
 
     .section-heading {
-      max-width: 650px;
-      margin-bottom: 48px;
+      max-width: 680px;
+      margin-bottom: 42px;
     }
 
     .section-heading h2 {
+      font-size: clamp(32px,4vw,46px);
       color: var(--navy);
-      font-size: clamp(32px, 4vw, 46px);
-      margin-bottom: 15px;
+      margin-bottom: 13px;
     }
 
     .section-heading p {
-      color: #6d7783;
+      color: var(--muted);
     }
+
+    /* ABOUT */
 
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
+      gap: 60px;
       align-items: center;
-      gap: 65px;
     }
 
     .about-image {
-      min-height: 490px;
+      min-height: 450px;
       background: url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1100&q=85') center/cover;
       position: relative;
     }
 
-    .about-image::after {
-      content: '';
+    .about-image:after {
+      content: "";
       position: absolute;
-      inset: 18px -18px -18px 18px;
+      inset: 15px -15px -15px 15px;
       border: 1px solid var(--gold);
       z-index: -1;
     }
 
     .about-copy h2 {
-      font-size: 43px;
+      font-size: 40px;
       color: var(--navy);
-      margin-bottom: 22px;
-    }
-
-    .about-copy p {
-      color: #68727e;
       margin-bottom: 18px;
     }
 
-    .gold-line {
-      width: 65px;
-      height: 3px;
-      background: var(--gold);
-      margin: 22px 0;
+    .about-copy p {
+      color: var(--muted);
+      margin: 0 0 16px;
     }
 
-    .services {
+    .gold-line {
+      height: 3px;
+      width: 60px;
+      background: var(--gold);
+      margin: 20px 0;
+    }
+
+    /* SERVICES */
+
+    .services, .faq {
       background: #fff;
     }
 
     .service-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
     }
 
     .service-card {
-      padding: 35px 28px;
-      border: 1px solid #e9e5dc;
+      padding: 30px 25px;
       background: #fff;
-      transition: .3s;
+      border: 1px solid #e9e4d9;
+      transition: .25s;
     }
 
     .service-card:hover {
-      transform: translateY(-7px);
-      box-shadow: 0 15px 35px rgba(16,27,43,.09);
+      transform: translateY(-5px);
       border-color: var(--gold);
+      box-shadow: 0 15px 30px #101b2b12;
     }
 
     .service-number {
+      font: 35px 'Playfair Display', serif;
       color: var(--gold);
-      font-family: 'Playfair Display', serif;
-      font-size: 35px;
-      margin-bottom: 22px;
+      margin-bottom: 15px;
     }
 
     .service-card h3 {
+      font-size: 21px;
       color: var(--navy);
-      font-size: 22px;
-      margin-bottom: 13px;
+      margin-bottom: 10px;
     }
 
     .service-card p {
-      color: #737d88;
       font-size: 14px;
+      color: var(--muted);
     }
+
+    /* GALLERY */
 
     .projects {
       background: var(--navy);
@@ -354,18 +405,18 @@
     }
 
     .projects .section-heading p {
-      color: #bac4d0;
+      color: #c0cad5;
     }
 
     .project-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3,1fr);
       gap: 18px;
     }
 
     .project-card {
-      min-height: 300px;
       position: relative;
+      min-height: 280px;
       overflow: hidden;
       background: #26384d;
     }
@@ -373,13 +424,13 @@
     .project-card img {
       width: 100%;
       height: 100%;
-      min-height: 300px;
+      min-height: 280px;
       object-fit: cover;
-      transition: .5s;
+      transition: .4s;
     }
 
     .project-card:hover img {
-      transform: scale(1.06);
+      transform: scale(1.05);
     }
 
     .project-caption {
@@ -387,116 +438,162 @@
       bottom: 0;
       left: 0;
       right: 0;
-      padding: 35px 20px 20px;
-      background: linear-gradient(transparent, rgba(0,0,0,.85));
-      color: white;
+      padding: 35px 18px 18px;
+      background: linear-gradient(transparent,#000d);
+      color: #fff;
     }
 
     .project-caption h3 {
-      font-size: 20px;
+      font-size: 19px;
     }
 
     .project-note {
-      margin-top: 25px;
-      color: #b9c4d0;
       font-size: 12px;
+      color: #b9c4d0;
+      margin-top: 20px;
     }
 
-    /* OUR PROCESS SECTION */
+    /* PROCESS */
 
     .process {
-      background: #f7f4ed;
+      background: var(--cream);
     }
 
     .process-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(4,1fr);
+      gap: 18px;
     }
 
     .process-card {
       background: #fff;
-      padding: 32px 25px;
-      border-top: 3px solid #c9a45c;
-      box-shadow: 0 10px 30px rgba(16,27,43,.05);
-      transition: .3s;
-    }
-
-    .process-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 15px 35px rgba(16,27,43,.10);
+      padding: 27px 22px;
+      border-top: 3px solid var(--gold);
+      box-shadow: 0 8px 25px #101b2b0b;
     }
 
     .process-card span {
-      color: #c9a45c;
-      font-family: 'Playfair Display', serif;
-      font-size: 35px;
+      font: 34px 'Playfair Display', serif;
+      color: var(--gold);
     }
 
     .process-card h3 {
-      color: #101b2b;
-      font-size: 21px;
-      margin: 18px 0 12px;
+      font-size: 20px;
+      color: var(--navy);
+      margin: 13px 0 9px;
     }
 
     .process-card p {
-      color: #737d88;
       font-size: 14px;
+      color: var(--muted);
     }
+
+    /* WHY CHOOSE US */
 
     .why-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 35px;
+      grid-template-columns: repeat(2,1fr);
+      gap: 30px;
     }
 
     .why-item {
       display: flex;
-      gap: 20px;
+      gap: 17px;
     }
 
     .why-icon {
-      width: 48px;
-      height: 48px;
-      flex-shrink: 0;
+      width: 45px;
+      height: 45px;
+      flex: 0 0 45px;
       display: grid;
       place-items: center;
       background: var(--navy);
       color: var(--gold);
-      font-size: 20px;
+      font-size: 19px;
     }
 
     .why-item h3 {
+      font-size: 20px;
       color: var(--navy);
-      font-size: 21px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .why-item p {
-      color: #737d88;
       font-size: 14px;
+      color: var(--muted);
     }
 
+    /* STATEMENT */
+
     .statement {
-      background: linear-gradient(rgba(12,24,39,.91), rgba(12,24,39,.91)),
-        url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=85') center/cover;
       text-align: center;
-      color: white;
-      padding: 105px 20px;
+      color: #fff;
+      background:
+        linear-gradient(#0c1827e8,#0c1827e8),
+        url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=85') center/cover;
+      padding: 95px 20px;
     }
 
     .statement h2 {
       max-width: 800px;
-      margin: auto auto 20px;
-      font-size: clamp(30px, 4vw, 48px);
+      margin: 0 auto 18px;
+      font-size: clamp(30px,4vw,46px);
     }
 
     .statement p {
       color: var(--gold);
-      letter-spacing: 3px;
+      letter-spacing: 2px;
       text-transform: uppercase;
       font-size: 11px;
     }
+
+    /* FAQ */
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    details {
+      border: 1px solid #e8e3d8;
+      background: #fff;
+      padding: 18px 20px;
+    }
+
+    summary {
+      cursor: pointer;
+      list-style: none;
+      color: var(--navy);
+      font-weight: 700;
+      position: relative;
+      padding-right: 28px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary:after {
+      content: "+";
+      position: absolute;
+      right: 0;
+      top: -3px;
+      color: var(--gold);
+      font-size: 22px;
+    }
+
+    details[open] summary:after {
+      content: "−";
+    }
+
+    details p {
+      color: var(--muted);
+      font-size: 14px;
+      padding-top: 12px;
+      max-width: 900px;
+    }
+
+    /* CONTACT */
 
     .contact {
       background: #fff;
@@ -504,25 +601,25 @@
 
     .contact-grid {
       display: grid;
-      grid-template-columns: .8fr 1.2fr;
-      gap: 60px;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 55px;
     }
 
     .contact-info h2 {
+      font-size: 39px;
       color: var(--navy);
-      font-size: 40px;
-      margin-bottom: 18px;
+      margin-bottom: 15px;
     }
 
-    .contact-info p {
-      color: #707b87;
-      margin-bottom: 25px;
+    .contact-info > p {
+      color: var(--muted);
+      margin-bottom: 23px;
     }
 
     .contact-detail {
-      margin: 20px 0;
-      padding-left: 17px;
       border-left: 2px solid var(--gold);
+      padding-left: 15px;
+      margin: 18px 0;
     }
 
     .contact-detail strong {
@@ -531,34 +628,34 @@
       font-size: 13px;
     }
 
-    .contact-detail span {
-      color: #737d88;
+    .contact-detail span,
+    .contact-detail a {
+      color: var(--muted);
       font-size: 14px;
     }
 
     .contact-form {
       background: var(--cream);
-      padding: 35px;
+      padding: 32px;
     }
 
     .contact-form h3 {
+      font-size: 26px;
       color: var(--navy);
-      font-size: 27px;
-      margin-bottom: 23px;
+      margin-bottom: 20px;
     }
 
     .form-row {
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .form-row input,
     .form-row textarea {
       width: 100%;
-      padding: 15px;
+      padding: 14px;
       border: 1px solid #dedbd3;
-      background: white;
-      font: inherit;
-      font-size: 13px;
+      background: #fff;
+      font: 13px 'DM Sans',sans-serif;
       outline: none;
     }
 
@@ -568,7 +665,7 @@
     }
 
     .form-row textarea {
-      min-height: 130px;
+      min-height: 120px;
       resize: vertical;
     }
 
@@ -577,43 +674,88 @@
       cursor: pointer;
     }
 
+    /* FOOTER */
+
     footer {
-      background: #0b1421;
-      color: white;
-      padding: 55px 0 20px;
+      background: #09121e;
+      color: #fff;
+      padding: 50px 0 20px;
     }
 
     .footer-grid {
       display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr;
-      gap: 40px;
-      padding-bottom: 40px;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 35px;
+      padding-bottom: 32px;
     }
 
     footer h3 {
+      font-size: 20px;
       color: var(--gold);
-      margin-bottom: 18px;
-      font-size: 21px;
+      margin-bottom: 14px;
     }
 
-    footer p,
-    footer a {
-      color: #b4bfcb;
+    footer p, footer a {
       font-size: 13px;
+      color: #b8c2ce;
     }
 
     footer a {
       display: block;
-      margin: 9px 0;
+      margin: 8px 0;
     }
 
     footer a:hover {
       color: var(--gold);
     }
 
+    .leadership {
+      margin: 10px 0 28px;
+      padding: 22px;
+      border: 1px solid #b58d4d55;
+      background: linear-gradient(120deg,#142238,#0d1725);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .leadership small {
+      display: block;
+      color: var(--gold);
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .leadership strong {
+      display: block;
+      color: #fff;
+      font: 600 19px 'Playfair Display',serif;
+    }
+
+    .leadership span {
+      font-size: 11px;
+      color: #b8c2ce;
+    }
+
+    .leadership .owner {
+      text-align: left;
+    }
+
+    .leadership .co {
+      text-align: right;
+    }
+
+    .footer-contact {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
     .copyright {
       border-top: 1px solid #263548;
-      padding-top: 20px;
+      padding-top: 18px;
       text-align: center;
       color: #8290a0;
       font-size: 11px;
@@ -621,21 +763,23 @@
 
     .whatsapp {
       position: fixed;
-      right: 22px;
-      bottom: 22px;
-      z-index: 999;
-      background: #20b866;
-      color: white;
+      right: 20px;
+      bottom: 20px;
+      z-index: 30;
       width: 55px;
       height: 55px;
+      border-radius: 50%;
       display: grid;
       place-items: center;
-      border-radius: 50%;
+      background: #20b866;
+      color: white;
       font-size: 25px;
-      box-shadow: 0 5px 20px rgba(0,0,0,.2);
+      box-shadow: 0 5px 20px #0003;
     }
 
-    @media (max-width: 850px) {
+    /* MOBILE */
+
+    @media(max-width:850px) {
       .menu-btn {
         display: block;
       }
@@ -643,18 +787,31 @@
       nav {
         display: none;
         position: absolute;
-        top: 82px;
+        top: 80px;
         left: 0;
         right: 0;
         background: var(--navy);
-        padding: 25px 5%;
+        padding: 22px 5%;
         flex-direction: column;
         align-items: flex-start;
-        gap: 20px;
+        gap: 18px;
       }
 
       nav.active {
         display: flex;
+      }
+
+      .hero .container {
+        grid-template-columns: 1fr .72fr;
+        gap: 20px;
+      }
+
+      .hero-profile {
+        width: 100%;
+      }
+
+      .hero-profile img {
+        height: 320px;
       }
 
       .about-grid,
@@ -664,37 +821,41 @@
 
       .service-grid,
       .project-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2,1fr);
       }
 
       .process-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .about-image {
-        min-height: 380px;
+        grid-template-columns: repeat(2,1fr);
       }
     }
 
-    @media (max-width: 560px) {
-      section {
-        padding: 70px 0;
+    @media(max-width:580px) {
+      .topbar .container {
+        font-size: 9px;
       }
 
-      .hero {
-        min-height: 620px;
+      .hero .container {
+        grid-template-columns: 1fr;
+        padding-top: 65px;
+        padding-bottom: 55px;
       }
 
-      .hero-content {
-        padding: 75px 0;
+      .hero-profile {
+        justify-self: start;
+        width: min(78%,290px);
+        margin-top: 8px;
       }
 
-      .btn {
-        margin: 5px 0;
+      .hero-profile img {
+        height: 300px;
       }
 
       .trust-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      section {
+        padding: 68px 0;
       }
 
       .service-grid,
@@ -705,12 +866,21 @@
         grid-template-columns: 1fr;
       }
 
-      .contact-form {
-        padding: 25px 18px;
+      .about-image {
+        min-height: 310px;
       }
 
-      .about-copy h2 {
-        font-size: 35px;
+      .about-copy h2,
+      .contact-info h2 {
+        font-size: 34px;
+      }
+
+      .contact-form {
+        padding: 23px 17px;
+      }
+
+      .leadership .co {
+        text-align: left;
       }
     }
   </style>
@@ -720,98 +890,147 @@
 
   <div class="topbar">
     <div class="container">
-      <span>EXCELLENCE IN CONSTRUCTION & FINISHING</span>
+      <span>HOME INTERIORS · CONSTRUCTION · FINISHING & MORE</span>
       <span>QUALITY · INTEGRITY · DISTINCTION</span>
     </div>
   </div>
 
   <header>
     <div class="container navbar">
-      <a href="#" class="logo">VELORA<span>CONSTRUCTION</span></a>
+      <a href="#home" class="logo">
+        VELORA ESTATES
+        <small>HOME INTERIORS & MORE</small>
+      </a>
 
-      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+      <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation"
+        aria-expanded="false">☰</button>
 
       <nav id="navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
+        <a href="#projects">Gallery</a>
         <a href="#process">Our Process</a>
-        <a href="#contact" class="nav-cta">Get a Consultation</a>
+        <a href="#faq">FAQs</a>
+        <a href="#contact" class="nav-cta">Contact Us</a>
       </nav>
     </div>
   </header>
 
   <main>
 
+    <!-- HERO SECTION -->
+
     <section class="hero" id="home">
       <div class="container">
-        <div class="hero-content">
-          <div class="eyebrow">Building with Purpose. Finishing with Excellence.</div>
-          <h1>We Create Spaces That Define <span>Excellence.</span></h1>
+
+        <div class="hero-copy">
+          <div class="eyebrow">
+            We Design. We Build. We Beautify Your Space.
+          </div>
+
+          <h1>
+            Beautiful Spaces.<br>
+            <span>Exceptional Living.</span>
+          </h1>
+
           <p>
-            From house development to refined interior finishing,
-            we bring craftsmanship, attention to detail and quality
-            together to create spaces worth living in.
+            From home interiors and construction to detailed finishing,
+            VELORA ESTATES brings your vision to life with thoughtful
+            design, careful workmanship and attention to detail.
           </p>
-          <a href="#contact" class="btn">Start Your Project</a>
-          <a href="#services" class="btn btn-outline">Explore Services</a>
+
+          <div class="actions">
+            <a href="#contact" class="btn">Start Your Project</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
         </div>
+
+        <div class="hero-profile">
+          <img src="orter-kin.jpg"
+            alt="ORTER-KIN, Founder and Principal Owner of VELORA ESTATES">
+
+          <div class="profile-caption">
+            <strong>ORTER-KIN</strong>
+            <span>Founder & Principal Owner</span>
+          </div>
+        </div>
+
       </div>
     </section>
 
+    <!-- TRUST STRIP -->
+
     <div class="trust">
       <div class="container trust-grid">
-        <div class="trust-item">
+        <div>
           <strong>Quality</strong>
           <span>Without Compromise</span>
         </div>
-        <div class="trust-item">
+
+        <div>
           <strong>Precision</strong>
           <span>In Every Detail</span>
         </div>
-        <div class="trust-item">
+
+        <div>
           <strong>Integrity</strong>
           <span>In Every Project</span>
         </div>
-        <div class="trust-item">
+
+        <div>
           <strong>Excellence</strong>
           <span>As Our Standard</span>
         </div>
       </div>
     </div>
 
+    <!-- ABOUT -->
+
     <section id="about">
       <div class="container about-grid">
-        <div class="about-image"></div>
+
+        <div class="about-image"
+          role="img"
+          aria-label="Elegant contemporary home interior"></div>
 
         <div class="about-copy">
-          <div class="eyebrow">Who We Are</div>
-          <h2>Crafting Beautiful Spaces. Building Lasting Value.</h2>
+          <div class="eyebrow">About VELORA ESTATES</div>
+
+          <h2>We Design. We Build. We Beautify Your Space.</h2>
+
           <div class="gold-line"></div>
+
           <p>
-            We are a construction and finishing company committed to
-            transforming building ideas into beautifully executed spaces.
+            VELORA ESTATES is focused on home interiors, construction
+            and finishing solutions that help transform spaces into
+            beautiful, functional environments.
           </p>
+
           <p>
-            Our approach combines thoughtful planning, skilled workmanship
-            and careful attention to detail. Whether it is a new development
-            or the final touches on a property, we aim for results that
-            reflect quality and distinction.
+            From the early stages of a project to the finishing touches,
+            our aim is to bring care, clear communication and attention
+            to detail to every assignment.
           </p>
-          <a href="#contact" class="btn">Work With Us</a>
+
+          <a href="#contact" class="btn">Discuss Your Project</a>
         </div>
+
       </div>
     </section>
 
+    <!-- SERVICES -->
+
     <section class="services" id="services">
       <div class="container">
+
         <div class="section-heading">
           <div class="eyebrow">What We Do</div>
           <h2>Our Services</h2>
           <p>
-            Comprehensive construction and finishing solutions,
-            delivered with care and professional attention.
+            Home improvement and construction services to help bring
+            your space together.
           </p>
         </div>
 
@@ -819,19 +1038,19 @@
 
           <article class="service-card">
             <div class="service-number">01</div>
-            <h3>House Development</h3>
+            <h3>Home Interiors</h3>
             <p>
-              Building development solutions from planning and structural
-              work to the creation of beautiful residential spaces.
+              Interior styling and finishing ideas that help create
+              comfortable, welcoming and beautifully arranged spaces.
             </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">02</div>
-            <h3>Floor Screeding</h3>
+            <h3>House Development</h3>
             <p>
-              Carefully prepared, level floor surfaces that provide
-              a strong foundation for your chosen floor finish.
+              Residential building and development solutions shaped
+              around your project requirements.
             </p>
           </article>
 
@@ -839,35 +1058,35 @@
             <div class="service-number">03</div>
             <h3>POP Ceilings & Designs</h3>
             <p>
-              Elegant ceiling installations and decorative designs
-              that bring character and refinement to interiors.
+              Decorative ceiling designs and installations that add
+              character and refinement to interiors.
             </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">04</div>
-            <h3>Interior Painting</h3>
+            <h3>Floor Screeding</h3>
             <p>
-              Beautiful interior colour finishes, applied with
-              attention to consistency, detail and presentation.
+              Floor preparation and screeding to create smooth,
+              level surfaces ready for suitable floor finishes.
             </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">05</div>
-            <h3>Exterior Painting</h3>
+            <h3>Painting & Wall Finishes</h3>
             <p>
-              Professional exterior finishes that enhance the
-              appearance and protection of your property.
+              Interior and exterior painting, colour finishes and
+              careful presentation of your spaces.
             </p>
           </article>
 
           <article class="service-card">
             <div class="service-number">06</div>
-            <h3>General Finishing</h3>
+            <h3>General Renovation & Finishing</h3>
             <p>
-              Complete finishing solutions that bring every
-              element of your building together beautifully.
+              Finishing and renovation work to help refresh,
+              improve and complete your property.
             </p>
           </article>
 
@@ -875,38 +1094,47 @@
       </div>
     </section>
 
+    <!-- GALLERY -->
+
     <section class="projects" id="projects">
       <div class="container">
+
         <div class="section-heading">
-          <div class="eyebrow">Our Portfolio</div>
+          <div class="eyebrow">Design Inspiration</div>
           <h2>Spaces That Inspire.</h2>
           <p>
-            A visual direction for the quality and style
-            we aim to deliver.
+            A glimpse of interior styles and finishes that can help
+            shape your next project.
           </p>
         </div>
 
         <div class="project-grid">
 
           <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
-              alt="Modern luxury house inspiration">
+            <img
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+              alt="Modern residential design inspiration">
+
             <div class="project-caption">
               <h3>Modern Residential Design</h3>
             </div>
           </div>
 
           <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"
+            <img
+              src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"
               alt="Elegant living room inspiration">
+
             <div class="project-caption">
-              <h3>Interior Finishing</h3>
+              <h3>Elegant Interior Finishing</h3>
             </div>
           </div>
 
           <div class="project-card">
-            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80"
+            <img
+              src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80"
               alt="Contemporary home interior inspiration">
+
             <div class="project-caption">
               <h3>Contemporary Living</h3>
             </div>
@@ -915,23 +1143,25 @@
         </div>
 
         <p class="project-note">
-          Portfolio images are illustrative inspiration images,
-          not verified company projects. They will be replaced
-          with genuine project photographs.
+          These are illustrative inspiration photographs, not
+          representations of verified VELORA ESTATES projects.
+          Genuine company project photos can be added as they become available.
         </p>
+
       </div>
     </section>
 
     <!-- OUR PROCESS -->
+
     <section class="process" id="process">
       <div class="container">
 
         <div class="section-heading">
           <div class="eyebrow">How We Work</div>
-          <h2>A Clear Process. Exceptional Results.</h2>
+          <h2>A Clear Process. Thoughtful Results.</h2>
           <p>
-            Every successful project begins with a clear plan
-            and ends with careful attention to detail.
+            We start by understanding your needs and work with you
+            through each agreed stage.
           </p>
         </div>
 
@@ -941,7 +1171,7 @@
             <span>01</span>
             <h3>Consultation</h3>
             <p>
-              We listen to your ideas, understand your requirements
+              We listen to your ideas, understand your needs
               and discuss your vision.
             </p>
           </article>
@@ -950,8 +1180,8 @@
             <span>02</span>
             <h3>Planning & Quote</h3>
             <p>
-              We discuss the scope of work, project requirements,
-              materials and quotation.
+              We discuss the scope, requirements, materials
+              and quotation for the work.
             </p>
           </article>
 
@@ -959,8 +1189,8 @@
             <span>03</span>
             <h3>Work & Craftsmanship</h3>
             <p>
-              Our focus is on careful execution, quality workmanship
-              and professional coordination.
+              Work is carried out with attention to agreed
+              details and quality workmanship.
             </p>
           </article>
 
@@ -968,8 +1198,8 @@
             <span>04</span>
             <h3>Final Review</h3>
             <p>
-              We review the completed work and address outstanding
-              details before handover.
+              We review the completed work and discuss any
+              outstanding details before handover.
             </p>
           </article>
 
@@ -977,15 +1207,17 @@
       </div>
     </section>
 
+    <!-- WHY CHOOSE US -->
+
     <section id="why-us">
       <div class="container">
 
         <div class="section-heading">
-          <div class="eyebrow">The Difference</div>
+          <div class="eyebrow">The VELORA Difference</div>
           <h2>Why Choose Us?</h2>
           <p>
-            We believe exceptional results come from
-            doing the important things right.
+            We believe good results come from doing the important
+            things right.
           </p>
         </div>
 
@@ -996,7 +1228,7 @@
             <div>
               <h3>Attention to Detail</h3>
               <p>
-                We care about the small details that make
+                We care about the small details that help
                 a finished space feel complete.
               </p>
             </div>
@@ -1007,7 +1239,7 @@
             <div>
               <h3>Quality Workmanship</h3>
               <p>
-                We value proper preparation, skilled execution
+                We value proper preparation, careful execution
                 and quality finishing.
               </p>
             </div>
@@ -1016,10 +1248,10 @@
           <div class="why-item">
             <div class="why-icon">✓</div>
             <div>
-              <h3>Professional Approach</h3>
+              <h3>Clear Communication</h3>
               <p>
-                Clear communication and thoughtful coordination
-                throughout the project.
+                We believe in discussing project needs
+                and expectations clearly.
               </p>
             </div>
           </div>
@@ -1027,10 +1259,10 @@
           <div class="why-item">
             <div class="why-icon">⌂</div>
             <div>
-              <h3>Customer Satisfaction</h3>
+              <h3>Your Vision Matters</h3>
               <p>
-                Your vision and expectations remain central
-                to the work we undertake.
+                Your requirements and the intended use
+                of your space guide the project.
               </p>
             </div>
           </div>
@@ -1039,38 +1271,118 @@
       </div>
     </section>
 
+    <!-- STATEMENT -->
+
     <section class="statement">
       <h2>
-        “A building becomes exceptional when every detail
-        is treated with excellence.”
+        “A beautiful space is created when vision meets
+        thoughtful execution.”
       </h2>
-      <p>Our Standard. Our Commitment.</p>
+
+      <p>VELORA ESTATES · Our Commitment</p>
     </section>
+
+    <!-- FAQ -->
+
+    <section class="faq" id="faq">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Helpful Information</div>
+          <h2>Frequently Asked Questions</h2>
+          <p>
+            Some useful answers before getting your project started.
+          </p>
+        </div>
+
+        <div class="faq-list">
+
+          <details>
+            <summary>What services does VELORA ESTATES provide?</summary>
+            <p>
+              Our listed services include home interiors, house
+              development, POP ceilings and designs, floor screeding,
+              painting, wall finishes, renovation and general finishing.
+            </p>
+          </details>
+
+          <details>
+            <summary>How do I request a quotation?</summary>
+            <p>
+              Contact us by phone or WhatsApp and describe the work
+              you have in mind. We can discuss the project requirements
+              and the next steps for preparing a quotation.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I discuss my project before making a decision?</summary>
+            <p>
+              Yes. Use the enquiry form or contact number to discuss
+              your ideas, requirements and questions before deciding
+              how to proceed.
+            </p>
+          </details>
+
+          <details>
+            <summary>How long will my project take?</summary>
+            <p>
+              Timing depends on the type of work, project size,
+              materials and site conditions. A realistic timeline
+              can be discussed after the project scope is understood.
+            </p>
+          </details>
+
+          <details>
+            <summary>Do you handle both interiors and construction work?</summary>
+            <p>
+              The services presented on this website cover home
+              interiors, construction, renovation and finishing.
+              Contact us with your specific requirements so we can
+              discuss the work.
+            </p>
+          </details>
+
+          <details>
+            <summary>How can I contact VELORA ESTATES?</summary>
+            <p>
+              Call or WhatsApp 07048503808, or send an enquiry
+              using the contact form on this page.
+            </p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
 
     <section class="contact" id="contact">
       <div class="container contact-grid">
 
         <div class="contact-info">
           <div class="eyebrow">Let's Build Together</div>
-          <h2>Your Vision Deserves Excellence.</h2>
+
+          <h2>Your Vision Deserves Careful Attention.</h2>
+
           <p>
-            Tell us about your building or finishing project.
-            We would be pleased to discuss how we can help.
+            Tell us about your home interior, construction
+            or finishing project. Contact us to begin the conversation.
           </p>
 
           <div class="contact-detail">
-            <strong>Phone</strong>
-            <span>+234 XXX XXX XXXX</span>
+            <strong>Call / WhatsApp</strong>
+            <a href="https://wa.me/2347048503808">07048503808</a>
           </div>
 
           <div class="contact-detail">
-            <strong>WhatsApp</strong>
-            <span>Available for project enquiries</span>
+            <strong>Business</strong>
+            <span>VELORA ESTATES — Home Interiors & More</span>
           </div>
 
           <div class="contact-detail">
-            <strong>Location</strong>
-            <span>Your business location goes here</span>
+            <strong>Enquiries</strong>
+            <span>Available by phone and WhatsApp</span>
           </div>
         </div>
 
@@ -1078,22 +1390,34 @@
           <h3>Request a Consultation</h3>
 
           <div class="form-row">
-            <input type="text" id="name"
-              placeholder="Your Full Name" required>
+            <input
+              type="text"
+              id="name"
+              placeholder="Your Full Name"
+              autocomplete="name"
+              required>
           </div>
 
           <div class="form-row">
-            <input type="tel" id="phone"
-              placeholder="Your Phone Number" required>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="Your Phone Number"
+              autocomplete="tel"
+              required>
           </div>
 
           <div class="form-row">
-            <input type="text" id="service"
-              placeholder="Service You Need" required>
+            <input
+              type="text"
+              id="service"
+              placeholder="Service You Need"
+              required>
           </div>
 
           <div class="form-row">
-            <textarea id="message"
+            <textarea
+              id="message"
               placeholder="Tell us about your project..."
               required></textarea>
           </div>
@@ -1108,69 +1432,110 @@
 
   </main>
 
+  <!-- FOOTER -->
+
   <footer>
     <div class="container">
 
       <div class="footer-grid">
 
         <div>
-          <h3>VELORA CONSTRUCTION</h3>
+          <h3>VELORA ESTATES</h3>
+
           <p>
-            Building excellence. Creating beautiful spaces.
-            Delivering quality through every stage of
-            construction and finishing.
+            Home interiors, construction, finishing and more.
+            We design. We build. We beautify your space.
+          </p>
+
+          <p style="margin-top:14px">
+            <a class="footer-contact"
+              href="https://wa.me/2347048503808">
+              Call / WhatsApp: 07048503808
+            </a>
           </p>
         </div>
 
         <div>
           <h3>Quick Links</h3>
           <a href="#home">Home</a>
-          <a href="#about">About Us</a>
+          <a href="#about">About</a>
           <a href="#services">Our Services</a>
-          <a href="#projects">Portfolio</a>
+          <a href="#projects">Gallery</a>
           <a href="#process">Our Process</a>
+          <a href="#faq">FAQs</a>
           <a href="#contact">Contact</a>
         </div>
 
         <div>
           <h3>Our Services</h3>
+          <a href="#services">Home Interiors</a>
           <a href="#services">House Development</a>
-          <a href="#services">Floor Screeding</a>
           <a href="#services">POP Ceilings</a>
-          <a href="#services">Painting</a>
-          <a href="#services">General Finishing</a>
+          <a href="#services">Floor Screeding</a>
+          <a href="#services">Painting & Finishing</a>
+        </div>
+
+      </div>
+
+      <div class="leadership">
+
+        <div class="owner">
+          <small>Founder & Principal Owner</small>
+          <strong>ORTER-KIN</strong>
+          <span>Leading VELORA ESTATES</span>
+        </div>
+
+        <div class="co">
+          <small>Co-Leadership</small>
+          <strong>KIN'S</strong>
+          <span>Working together in leadership</span>
         </div>
 
       </div>
 
       <div class="copyright">
-        © <span id="year"></span> VELORA CONSTRUCTION.
-        All Rights Reserved.
+        © <span id="year"></span> VELORA ESTATES.
+        All Rights Reserved. · Building Excellence. Creating Legacies.
       </div>
 
     </div>
   </footer>
 
-  <a class="whatsapp" id="whatsappLink"
-    href="#" aria-label="Chat on WhatsApp">✆</a>
+  <!-- WHATSAPP BUTTON -->
+
+  <a
+    class="whatsapp"
+    id="whatsappLink"
+    href="https://wa.me/2347048503808"
+    aria-label="Chat with VELORA ESTATES on WhatsApp">
+    ✆
+  </a>
+
+  <!-- JAVASCRIPT -->
 
   <script>
-    // REPLACE WITH THE COMPANY'S REAL WHATSAPP NUMBER.
-    // Use country code and digits only.
-    const WHATSAPP_NUMBER = "2348000000000";
+    const WHATSAPP_NUMBER = "2347048503808";
 
     const menuBtn = document.getElementById("menuBtn");
     const navigation = document.getElementById("navigation");
 
     menuBtn.addEventListener("click", () => {
-      const isOpen = navigation.classList.toggle("active");
-      menuBtn.setAttribute("aria-expanded", isOpen);
+      const opened = navigation.classList.toggle("active");
+
+      menuBtn.setAttribute("aria-expanded", String(opened));
+
+      menuBtn.setAttribute(
+        "aria-label",
+        opened ? "Close navigation" : "Open navigation"
+      );
     });
 
     navigation.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => {
         navigation.classList.remove("active");
+
         menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open navigation");
       });
     });
 
@@ -1182,26 +1547,36 @@
 
     document.getElementById("contactForm").addEventListener(
       "submit",
-      function(event) {
+      event => {
         event.preventDefault();
 
-        const name = document.getElementById("name").value.trim();
-        const phone = document.getElementById("phone").value.trim();
-        const service = document.getElementById("service").value.trim();
-        const message = document.getElementById("message").value.trim();
+        const name =
+          document.getElementById("name").value.trim();
 
-        const text =
-          "Hello, I would like to make a project enquiry.\n\n" +
-          "Name: " + name + "\n" +
-          "Phone: " + phone + "\n" +
-          "Service: " + service + "\n" +
-          "Project Details: " + message;
+        const phone =
+          document.getElementById("phone").value.trim();
 
-        const whatsappURL =
-          "https://wa.me/" + WHATSAPP_NUMBER +
-          "?text=" + encodeURIComponent(text);
+        const service =
+          document.getElementById("service").value.trim();
 
-        window.open(whatsappURL, "_blank");
+        const message =
+          document.getElementById("message").value.trim();
+
+        const enquiry =
+          "Hello VELORA ESTATES, I would like to make a project enquiry.\n\n" +
+          "Name: " + name +
+          "\nPhone: " + phone +
+          "\nService: " + service +
+          "\nProject Details: " + message;
+
+        window.open(
+          "https://wa.me/" +
+          WHATSAPP_NUMBER +
+          "?text=" +
+          encodeURIComponent(enquiry),
+          "_blank",
+          "noopener"
+        );
       }
     );
   </script>
